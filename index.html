@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samar Chughtai · WordPress &amp; Web Developer</title>
+  <meta name="description" content="Portfolio of Samar Chughtai, a junior WordPress and web developer in Brampton, ON. Live client websites built with WordPress, Elementor, HTML, CSS and JavaScript.">
+  <meta property="og:title" content="Samar Chughtai · WordPress &amp; Web Developer">
+  <meta property="og:description" content="Live client websites built with WordPress, Elementor, HTML, CSS and JavaScript.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/masjid-desktop.webp">
+  <meta name="theme-color" content="#0f1a33">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1a33'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' text-anchor='middle' fill='%23f0a35e'%3ESC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" aria-label="Samar Chughtai, home">
+        <span class="brand__mark">SC</span>
+        <span class="brand__name">Samar Chughtai</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact" class="btn btn--small">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <div class="hero__text reveal">
+          <p class="status"><span class="dot" aria-hidden="true"></span> Open to part-time web roles · GTA or remote</p>
+          <h1>I build websites that do a real job for <span class="hl">real businesses</span>.</h1>
+          <p class="lead">I'm Samar, a junior WordPress &amp; web developer and Computer Programming student at Humber Polytechnic (graduating April 2027). I've built sites for a mosque, a limousine service, a car-shipping company and a Toronto staffing agency.</p>
+          <div class="hero__cta">
+            <a href="#work" class="btn">See my work</a>
+            <a href="assets/Samar_Chughtai_Resume.pdf" class="btn btn--ghost" download>Download résumé</a>
+          </div>
+          <ul class="hero__meta">
+            <li><b>4</b> client projects</li>
+            <li><b>WordPress</b> + hand-coded</li>
+            <li><b>Full-time</b> from May 2027</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="frame frame--hero">
+            <div class="frame__bar"><i></i><i></i><i></i><span>mubarakmosque.codebright.ca</span></div>
+            <img src="assets/img/masjid-desktop.webp" alt="" width="1440" height="900">
+          </div>
+          <div class="float float--phone">
+            <img src="assets/img/limo-mobile.webp" alt="" width="520" height="1125">
+          </div>
+          <div class="float float--widget">
+            <img src="assets/img/masjid-prayer-widget.webp" alt="" width="560" height="980">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK ===== -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Four projects, four real clients</h2>
+          <p class="section__sub">For each one: the problem, what I built, and how it turned out.</p>
+        </header>
+
+        <!-- Project 1 -->
+        <article class="case reveal">
+          <div class="case__media">
+            <div class="frame">
+              <div class="frame__bar"><i></i><i></i><i></i><span>mubarakmosque.codebright.ca</span></div>
+              <img src="assets/img/masjid-desktop.webp" alt="Masjid Mubarak homepage with a drone photo of the mosque" width="1440" height="900" loading="lazy">
+            </div>
+            <div class="float float--widget float--case">
+              <img src="assets/img/masjid-prayer-widget.webp" alt="Live prayer-times widget showing today's times and the next prayer" width="560" height="980" loading="lazy">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="case__num">01 <span class="badge">In development</span></p>
+            <h3>Masjid Mubarak</h3>
+            <p class="case__client">Mosque in Brampton · <b>Role:</b> Developer</p>
+            <dl class="case__story">
+              <dt>Problem</dt>
+              <dd>Members need accurate prayer times every day, and the times change daily through the year.</dd>
+              <dt>What I built</dt>
+              <dd>A WordPress and Elementor site with a live prayer-times feature. A WPCode snippet serves times from the Daily Prayer Time plugin through a <strong>custom REST API endpoint</strong>, and JavaScript shows today's and this week's times, the next prayer and a printable schedule.</dd>
+              <dt>Result</dt>
+              <dd>Times update on their own from one source, so nobody has to edit the page by hand.</dd>
+            </dl>
+            <ul class="tags"><li>WordPress</li><li>Elementor</li><li>JavaScript</li><li>REST API</li><li>WPCode</li></ul>
+            <a class="link" href="https://mubarakmosque.codebright.ca/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="case case--rev reveal">
+          <div class="case__media">
+            <div class="frame">
+              <div class="frame__bar"><i></i><i></i><i></i><span>topclasslimo.ca</span></div>
+              <img src="assets/img/limo-desktop.webp" alt="Top Class Limo homepage in black and gold" width="1440" height="900" loading="lazy">
+            </div>
+            <div class="float float--phone float--case">
+              <img src="assets/img/limo-mobile.webp" alt="Top Class Limo on a phone, with a call-now button" width="520" height="1125" loading="lazy">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="case__num">02</p>
+            <h3>Top Class Limo</h3>
+            <p class="case__client">Luxury limousine service · <b>Role:</b> Designer &amp; developer</p>
+            <dl class="case__story">
+              <dt>Problem</dt>
+              <dd>The business needed a website that looks premium and makes it easy for customers to call and book, especially on a phone.</dd>
+              <dt>What I built</dt>
+              <dd>I designed and <strong>hand-coded</strong> a responsive site with About, Fleet, Services, Gallery and Contact sections, a mobile navigation menu and a click-to-call button that stays on screen on mobile.</dd>
+              <dt>Result</dt>
+              <dd>The site is live and deployed behind Cloudflare.</dd>
+            </dl>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Cloudflare</li></ul>
+            <a class="link" href="https://topclasslimo.ca/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="case reveal">
+          <div class="case__media">
+            <div class="frame">
+              <div class="frame__bar"><i></i><i></i><i></i><span>performanceautocarrier.com/booking-form</span></div>
+              <img src="assets/img/pac-form-step2.webp" alt="Booking form step 2: contact information fields" width="1080" height="610" loading="lazy">
+            </div>
+            <div class="float float--card float--case">
+              <img src="assets/img/pac-form-step1.webp" alt="Booking form step 1: choose truck or rail booking" width="880" height="200" loading="lazy">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="case__num">03</p>
+            <h3>Performance Auto Carrier</h3>
+            <p class="case__client">Canadian car-shipping company · <b>Role:</b> Developer (booking form)</p>
+            <dl class="case__story">
+              <dt>Problem</dt>
+              <dd>A car shipment needs a lot of details. One long form is hard to fill in, and incomplete requests waste the company's time.</dd>
+              <dt>What I built</dt>
+              <dd>A <strong>multi-step booking form</strong> with Contact Form 7 on the company's WordPress site. I styled the layout, added field validation and set up email routing for customer requests.</dd>
+              <dt>Result</dt>
+              <dd>Customers fill in the booking one step at a time, and complete requests go straight to the company by email.</dd>
+            </dl>
+            <ul class="tags"><li>WordPress</li><li>Contact Form 7</li><li>Form validation</li><li>CSS</li></ul>
+            <a class="link" href="https://www.performanceautocarrier.com/booking-form/?booking-type=truck" target="_blank" rel="noopener">See the form <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="case case--rev case--float-right reveal">
+          <div class="case__media">
+            <div class="frame">
+              <div class="frame__bar"><i></i><i></i><i></i><span>auumsolutions.com/about-us</span></div>
+              <img src="assets/img/auum-desktop.webp" alt="Auum Solutions About Us page hero section" width="1440" height="780" loading="lazy">
+            </div>
+            <div class="float float--phone float--case">
+              <img src="assets/img/auum-mobile.webp" alt="Auum Solutions About Us page on a phone" width="520" height="867" loading="lazy">
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="case__num">04</p>
+            <h3>Auum Solutions: About Us page</h3>
+            <p class="case__client">Toronto staffing agency · <b>Role:</b> WordPress Developer, remote Riipen placement</p>
+            <dl class="case__story">
+              <dt>Problem</dt>
+              <dd>The agency needed a new About Us page that matched its brand and worked on every device.</dd>
+              <dt>What I built</dt>
+              <dd>I designed and built the page from scratch in WordPress on Hostinger, then tested it on desktop, tablet and mobile in Chrome, Firefox and Safari. When an accidental server restore wiped it, I <strong>rebuilt the page and set up independent backups</strong>.</dd>
+              <dt>Result</dt>
+              <dd>I presented the page to management for approval and left the team with backups and written restoration steps.</dd>
+            </dl>
+            <ul class="tags"><li>WordPress</li><li>CSS</li><li>Responsive design</li><li>Hostinger</li><li>Documentation</li></ul>
+            <a class="link" href="https://auumsolutions.com/about-us/" target="_blank" rel="noopener">Visit page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--tint" id="skills">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Tech stack</p>
+          <h2>What I work with</h2>
+        </header>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>Languages</h3>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SQL</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Frameworks &amp; CMS</h3>
+            <ul class="chips"><li>WordPress</li><li>Elementor</li><li>Contact Form 7</li><li>WPCode</li><li>React (basic)</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Tools &amp; platforms</h3>
+            <ul class="chips"><li>Git &amp; GitHub</li><li>Hostinger</li><li>Cloudflare</li><li>Shopify</li><li>Canva</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience">
+      <div class="wrap exp">
+        <div class="reveal">
+          <header class="section__head section__head--left">
+            <p class="eyebrow">Experience</p>
+            <h2>Where I've worked</h2>
+          </header>
+          <ol class="timeline">
+            <li>
+              <span class="when">Jul – Sep 2026</span>
+              <h3>WordPress Developer · Auum Solutions Inc.</h3>
+              <p>Remote Riipen placement with a Toronto staffing agency. Built their About Us page (project 04).</p>
+            </li>
+            <li>
+              <span class="when">Jul – Sep 2026</span>
+              <h3>Video Control Operator · AMJ Canada</h3>
+              <p>Set up and ran multi-camera switchers, audio and recording gear for live events and national conferences, and edited footage into finished videos.</p>
+            </li>
+            <li>
+              <span class="when">Nov 2023 – Present</span>
+              <h3>Youth Coordinator (Volunteer) · Ahmadiyya Muslim Youth Association</h3>
+              <p>Lead a youth group of 34, plan events, coordinate volunteers and send parents a monthly newsletter I design in Canva.</p>
+            </li>
+            <li>
+              <span class="when">Nov 2024 – Mar 2025</span>
+              <h3>Co-op Student · LA Fitness</h3>
+              <p>Front-desk check-ins and keeping the gym floor clean, safe and organized.</p>
+            </li>
+          </ol>
+        </div>
+        <aside class="edu reveal">
+          <p class="eyebrow">Education</p>
+          <h3>Diploma, Computer Programming</h3>
+          <p>Humber Polytechnic, Toronto</p>
+          <p class="when">Sep 2025 – Apr 2027 (expected)</p>
+          <hr>
+          <p class="eyebrow">Availability</p>
+          <p>Part-time now, around classes.<br>Full-time from May 2027.</p>
+          <p>Brampton, ON · on-site in the GTA or remote.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="wrap contact__inner reveal">
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <h2>Need a website built or fixed?<br>Let's talk.</h2>
+        <p>I'm looking for a part-time WordPress or web developer role, and full-time work from May 2027.</p>
+        <div class="contact__cta">
+          <a class="btn btn--light" href="mailto:samarchughtai07@gmail.com">samarchughtai07@gmail.com</a>
+          <a class="btn btn--outline-light" href="https://www.linkedin.com/in/samar-chughtai" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn--outline-light" href="assets/Samar_Chughtai_Resume.pdf" download>Résumé (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Samar Chughtai</span>
+      <span>Hand-coded with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
